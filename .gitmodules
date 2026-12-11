@@ -1,0 +1,9 @@
+[submodule "YOLO"]
+	path = YOLO
+	url = https://github.com/nicoVascon/cdip-yolo.git
+[submodule "SAM2"]
+	path = SAM2
+	url = https://github.com/nicoVascon/cdip-sam2.git
+[submodule "detectron2"]
+	path = detectron2
+	url = https://github.com/nicoVascon/cdip-detectron2.git
